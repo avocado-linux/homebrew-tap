@@ -5,23 +5,23 @@ class AvocadoCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/avocado-linux/avocado-cli/releases/download/1.2.0/avocado-1.2.0_aarch64-apple-darwin.tar.gz"
-      sha256 "5ed7e42466fec4beaa4f90283ba19261d7be098fee1e870f60388073ed3d2386"
+      url "https://github.com/avocado-linux/avocado-cli/releases/download/1.3.0/avocado-1.3.0_aarch64-apple-darwin.tar.gz"
+      sha256 "44198241e56299853e9c343f04e38ac263881ddd85efac16a909f9ef8931eed2"
     end
     on_intel do
-      url "https://github.com/avocado-linux/avocado-cli/releases/download/1.2.0/avocado-1.2.0_x86_64-apple-darwin.tar.gz"
-      sha256 "ebf51329cba22567f21bdd41407d739cdfb0c4ed685fb81acfd8a0cd6fb28a0b"
+      url "https://github.com/avocado-linux/avocado-cli/releases/download/1.3.0/avocado-1.3.0_x86_64-apple-darwin.tar.gz"
+      sha256 "df8257030eb9e9540287c326eee27dfd8c8505aaca3fad9fd8b6b30b4e31684d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/avocado-linux/avocado-cli/releases/download/1.2.0/avocado-1.2.0_aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b5eb1f7266ec0f06b1ccee0b66a1c1d9ff0f84d7fee26117476c7b2dbaefbcc1"
+      url "https://github.com/avocado-linux/avocado-cli/releases/download/1.3.0/avocado-1.3.0_aarch64-unknown-linux-musl.tar.gz"
+      sha256 "acc103de2a343d9c2670feaf91e8f2047040f12921e772c576866df446d39023"
     end
     on_intel do
-      url "https://github.com/avocado-linux/avocado-cli/releases/download/1.2.0/avocado-1.2.0_x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9cd1b337c6300e58935ae2cdd6c3c88c2375876ac1be576f7791a771bb716bae"
+      url "https://github.com/avocado-linux/avocado-cli/releases/download/1.3.0/avocado-1.3.0_x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "06fe44aa64c54603762560998901c726e076d60674a4acb97b5b43f6ce88c212"
     end
   end
 
